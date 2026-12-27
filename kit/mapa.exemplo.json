@@ -1,0 +1,15 @@
+{
+  "geojson": "paises.geojson",
+  "palavras": "audio/palavras.json",
+  "audio": "audio/narracao.mp3",
+  "credito": "Map: Natural Earth",
+  "destaques": ["Panama"],
+  "imagens": [],
+  "camera": [
+    { "quando": 0, "centro": [-88, 22], "zoom": 2.6 },
+    { "quando": "Panamá", "centro": [-80, 8.6], "zoom": 5.4, "viagem": 1.4 },
+    { "quando": "oceanos", "centro": [-88, 22], "zoom": 2.6, "viagem": 1.2 }
+  ],
+  "lugares": [{ "quando": "Panamá", "nome": "PANAMÁ", "ponto": [-80, 8.6] }],
+  "rotas": [{ "de": "oceanos", "ate": "navio", "pontos": [[-74, 40.5], [-73.5, 22], [-79.9, 9.3], [-79.5, 8.7], [-81, 6], [-106, 18], [-122.6, 37.7]] }]
+}
